@@ -21,5 +21,5 @@ function GuessInput({ guess, setGuess, onSubmit, disabled }) {
         </div>
     );
 }
-
+// Makes GuessInput available to other components through imports
 export default GuessInput;
