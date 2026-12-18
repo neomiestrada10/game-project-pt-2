@@ -19,5 +19,7 @@ function GuessInput({ guess, setGuess, onSubmit, disabled }) {
                 Enter
             </button>
         </div>
-    )
+    );
 }
+
+export default GuessInput;
