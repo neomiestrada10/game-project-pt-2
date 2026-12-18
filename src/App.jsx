@@ -89,8 +89,8 @@ function App() {
       {/* Pass the feedback message to the child component. */}
       <Feedback message={message} />
 
-      {/* Pass the attempt count to the child component. */}
-      <Attempts attempts={attempts} />
+      {/* Pass the maximum of 3 guesses from App.jsx into Attempts.jsx, so the component can calculate how many guesses remain. */}
+      <Attempts attempts={attempts} maxAttempts={MAX_ATTEMPTS} />
 
       <button onClick={restartGame}>Play Again</button>
     </div>
