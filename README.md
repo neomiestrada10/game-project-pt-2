@@ -1,41 +1,16 @@
-# Number Guessing Game
+# React + Vite
 
-## Description
-A simple interactive number guessing game built with HTML, CSS, and JavaScript. The player tries to guess a randomly generated secret number between 1 and 20.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## How to Play
-1. Enter a number between 1 and 20.
-2. Click the Guess button to submit your answer.
-3. The game will tell you if your guess is too high, too low, or correct.
-4. Keep guessing until you find the secret number!
-5. Click the Restart button to play again.
+Currently, two official plugins are available:
 
-## Features
-- Randomly generated secret number.
-- User input validation.
-- Feedback for each guess.
-- Attempt counter.
-- Restart functionality.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Technologies Used
-- HTML
-- CSS
-- JavaScript
+## React Compiler
 
-## What I Learned
-- Generating random numbers using `Math.random()`.
-- Selecting HTML elements using `querySelector()`.
-- Handling button clicks with event listeners.
-- Getting and converting user input.
-- Using conditional statements.
-- Updating webpage content through DOM manipulation.
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Getting Started
-1. Clone this repository.
-2. Open the project folder in VS Code.
-3. Open `index.html` in your browser.
-4. Start playing!
+## Expanding the ESLint configuration
 
----
-
-Created by Neomi Estrada
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
