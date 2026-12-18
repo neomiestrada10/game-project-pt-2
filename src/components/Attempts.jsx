@@ -1,10 +1,11 @@
-// This displays the number of guesses the player has made
-function Attempts({ attempts }) {
+// This displays the number of guesses the player has made and how many is left
+function Attempts({ attempts, maxAttempts }) {
     return (
         // Container used to group and style the attempts display
         <div className="attempts-container">
-            {/* Displays the current number of attempts */}
-            <p>Attempts: {attempts}</p>
+            {/* Displays the current number of attempts and how many remaining*/}
+            <p>Attempts: {attempts} / {maxAttempts}</p>
+            <p>Number of guesses remaining: {maxAttempts - attempts}</p>
         </div>
     );
 }
