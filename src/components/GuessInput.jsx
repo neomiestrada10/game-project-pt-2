@@ -1,7 +1,7 @@
 // GuessInput component receives the current guess, functions to update it
 // and submit it, and a disabled state from its parent component.
 
-function GuessInput({ guess, setGuess, onSubmit, disabled }) {
+function GuessInput({ guess, setGuess, onSubmit, disabled }) { // props
     return (
         <div>
             {/* Input field where the user enters their number guess */}
