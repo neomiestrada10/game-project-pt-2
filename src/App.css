@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: cursive;
+    background-image: url("/images/galaxy.jpeg"); /* Change path since we moved image to public folder */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.5);
+    border: 2px solid #3E2F84;
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+}
+
+h1, p {
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.attempts-container {
+    margin-top: 10px;
+}
+
+button {
+    background-color: #FFF0F5;
+    color: #3E2F84;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: cursive;
+    border: 2px solid #3E2F84;
+}
+
+input {
+    background-color: #FFF0F5;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    border: 2px solid #3E2F84;
+    width: 250px;
+    font-family: cursive;
+    margin-right: 5px;
+}

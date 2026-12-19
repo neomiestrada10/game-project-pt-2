@@ -1,41 +1,45 @@
-# Number Guessing Game
+# Guess My Number – React
 
-## Description
-A simple interactive number guessing game built with HTML, CSS, and JavaScript. The player tries to guess a randomly generated secret number between 1 and 20.
+## About the Project
 
-## How to Play
-1. Enter a number between 1 and 20.
-2. Click the Guess button to submit your answer.
-3. The game will tell you if your guess is too high, too low, or correct.
-4. Keep guessing until you find the secret number!
-5. Click the Restart button to play again.
+Guess My Number is a simple number guessing game where the goal is to guess a randomly generated number between 1 and 20 in three attempts. This project was originally created using vanilla JavaScript but later converted into React to practice with React components and props.
 
 ## Features
-- Randomly generated secret number.
-- User input validation.
-- Feedback for each guess.
-- Attempt counter.
-- Restart functionality.
+
+- Randomly generates a secret number between 1 and 20.
+- Provides feedback when a guess is too high or too low.
+- Limits players to three guesses per game.
+- Includes a Play Again button to restart the game.
 
 ## Technologies Used
+
+- React
+- JavaScript
 - HTML
 - CSS
-- JavaScript
+- Vite
 
-## What I Learned
-- Generating random numbers using `Math.random()`.
-- Selecting HTML elements using `querySelector()`.
-- Handling button clicks with event listeners.
-- Getting and converting user input.
-- Using conditional statements.
-- Updating webpage content through DOM manipulation.
+## How to Run the Project
 
-## Getting Started
-1. Clone this repository.
-2. Open the project folder in VS Code.
-3. Open `index.html` in your browser.
-4. Start playing!
+1. Clone the repository.
+2. Open the project folder in your terminal.
+3. Install the dependencies:
 
----
+   ```bash
+   npm install
+   ```
 
-Created by Neomi Estrada
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL provided by Vite in your browser.
+
+## Future Improvements
+
+- Add difficulty levels.
+- Display previous guesses.
+- Add a hint feature.
+- Track the player's best score.

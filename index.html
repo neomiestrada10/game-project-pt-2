@@ -1,28 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Guess My Number</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-    <div class="container">
-        <h1>Welcome to Guess My Number!</h1>
-        <p>I'm thinking of a number between 1 through 20.</p>
-        <input type="number" id="guessInput" placeholder="Enter your guess">
-        <button id="guessButton">Enter</button>
-        <p id="message">What do you think the number is?</p>
-
-        <button id="restartButton">Play Again</button>
-        <div class=attempts-container>
-            <p>Attempts: <span id="attempts">0</span></p>
-        </div>
-    </div>
-
-    <script src="script.js"></script>
-</body>
-
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>game-project</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
